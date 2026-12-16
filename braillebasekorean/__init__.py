@@ -97,22 +97,21 @@ class BrailleBaseKorean(BrailleBase):
             # CHOSEONG
             jamo_l = hangul_list[0]
             if jamo_l != "lㅇ":
-                braille_l = self.output_braille_txt(jamo_l)
+                braille_l = self.to_braille_txt(jamo_l)
                 if braille_l:
                     register_list.extend(braille_l)
 
             # JUNGSEONG
             jamo_v = hangul_list[1]
-            braille_v = self.output_braille_txt(jamo_v)
+            braille_v = self.to_braille_txt(jamo_v)
             if braille_v:
                 register_list.extend(braille_v)
 
             # JONGSEONG
             if len(hangul_list) == 3:
                 jamo_t = hangul_list[2]
-                braille_t = self.output_braille_txt(jamo_t)
+                braille_t = self.to_braille_txt(jamo_t)
                 if braille_t:
                     register_list.extend(braille_t)
 
             self.append_braille_letter(hangul, register_list, 2)
-    
