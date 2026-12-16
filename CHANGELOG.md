@@ -1,4 +1,7 @@
 
+## 2026/12/16 - Version 0.4.1
+- Bug fix in init methods caused by the output method being renamed in the new architecture.
+- 
 ## 2026/12/06 - Version 0.4.0
 - Renaming the method from 'confidence test' to 'convert_text_to_braille_data'.
 - convert_text_to_braille_data(): Modification of redundant processing, utilizing Braille data already calculated by core_processing_engine(), without altering the final output.
